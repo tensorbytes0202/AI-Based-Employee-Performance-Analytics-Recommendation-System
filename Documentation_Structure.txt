@@ -1,0 +1,49 @@
+DOCUMENTATION PDF STRUCTURE FOR ESE EXAMINATION
+
+COVER PAGE
+- Project Title: AI-Based Employee Performance Analytics & Recommendation System
+- Course: AI Driven Full Stack Development (AI308B)
+- Semester: B.Tech, 4th SEMESTER
+- Submitted by: [Your Name]
+- Roll No: [Your Roll No]
+
+1. INTRODUCTION & OBJECTIVES
+- Brief description of the project and its goals (AI recommendations for employees).
+
+2. SYSTEM ARCHITECTURE & FOLDER STRUCTURE
+- Provide the text representation of your folder structure (backend/frontend).
+- Draw a simple block diagram: Frontend (React) <-> Backend (Express) <-> DB (MongoDB) <-> AI API (OpenRouter).
+
+3. CODE SNAPSHOTS
+- Include a few key code snippets:
+  - Employee Schema (backend/models/Employee.js)
+  - AI Controller (backend/controllers/aiController.js)
+  - Frontend AI Recommendation Component (frontend/src/pages/AIRecommendation.jsx)
+
+4. MONGODB ATLAS SETUP (Screenshots)
+- Screenshot of MongoDB Clusters page.
+- Screenshot of the `employees` and `users` collections with stored data.
+
+5. POSTMAN / THUNDER CLIENT API TESTING (Screenshots)
+- Auth: POST /api/auth/signup (Success JSON)
+- Auth: POST /api/auth/login (JWT Token JSON)
+- Employee: POST /api/employees (Data saved message)
+- Employee: GET /api/employees
+- Employee: GET /api/employees/search?department=Engineering
+- AI: POST /api/ai/recommend (AI output JSON response)
+
+6. FRONTEND OUTPUT (Screenshots)
+- Registration / Login Page.
+- Employee List Dashboard (showing filtering and sorting).
+- Add Employee Form.
+- AI Recommendation Page showing the insights.
+
+7. DEPLOYMENT ON RENDER (Screenshots)
+- Screenshot of Render Dashboard showing "Web Service" deployed successfully.
+- Live testing of the Frontend URL.
+- Live testing of the Backend API URL.
+
+8. LINKS
+- GitHub Repository Link: [Link]
+- Live Frontend URL: [Link]
+- Backend API URL: [Link]

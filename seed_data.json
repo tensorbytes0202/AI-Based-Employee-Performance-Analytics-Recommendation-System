@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Sarah Connor",
+    "email": "sarah.connor@example.com",
+    "department": "Engineering",
+    "skills": ["React", "Node.js", "AWS", "Python"],
+    "performanceScore": 92,
+    "experience": 5
+  },
+  {
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "department": "Sales",
+    "skills": ["CRM", "Negotiation", "B2B Sales"],
+    "performanceScore": 75,
+    "experience": 3
+  },
+  {
+    "name": "Emily Chen",
+    "email": "emily.chen@example.com",
+    "department": "Design",
+    "skills": ["Figma", "UI/UX", "Adobe Creative Suite"],
+    "performanceScore": 88,
+    "experience": 4
+  },
+  {
+    "name": "Michael Chang",
+    "email": "michael.c@example.com",
+    "department": "Engineering",
+    "skills": ["Java", "Spring Boot", "Docker", "Kubernetes"],
+    "performanceScore": 65,
+    "experience": 2
+  },
+  {
+    "name": "Jessica Davis",
+    "email": "jessica.d@example.com",
+    "department": "Marketing",
+    "skills": ["SEO", "Content Strategy", "Google Analytics"],
+    "performanceScore": 82,
+    "experience": 6
+  }
+]
